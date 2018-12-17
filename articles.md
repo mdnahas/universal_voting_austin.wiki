@@ -1,3 +1,5 @@
+# Articles on Universal Voting (its theory and use in USA)
+
 We're using the term "universal voting" for all voting but this could be confused with "[universal sufferage](https://en.wikipedia.org/wiki/Universal_suffrage)", which is the concept that all have the _right_ to vote.  Others have called our goal "mandatory voting" or "compulsory voting".
 
 [Wikipedia's page on Compulsory Voting](https://en.wikipedia.org/wiki/Compulsory_voting
