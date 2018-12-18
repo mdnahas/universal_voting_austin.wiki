@@ -1,5 +1,7 @@
 # Austin's Laws and Rules for Ballot Propositions
 
+[Austin's City Charter](https://library.municode.com/tx/austin/codes/code_of_ordinances?nodeId=CH)
+
 ! We need to look into "home rule" charters.  The idea was that the city might only have to obey the state constitution and could overrule state laws.  It might not exist any more.  There's a note in the state constitution in Article IX Section 3 saying it was repealed.  
 
 
