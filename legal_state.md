@@ -49,9 +49,13 @@ notices of offices and departments of the state government. The explanatory stat
 
 ## County / City relationship
 
+It sounds like a county is just an arm of the State government.  It can pass regulations, but not laws.  It is subservient to the state legislature.  
+
+A city is a corporation.  It can create its own charter ("Home Rule"?) or fall under general state law.  The state constitution says how a charter can be amended.  (See above on charters.)
+
 **page 153** Article XI, Section 1: The several counties of this State are hereby recognized as legal subdivisions of the State.
 
-
+**page 93** Article V, Section 18: (b) Each county shall, in the manner provided for justice of the peace and constable precincts, be divided into four commissioners precincts in each of which there shall be elected by the qualified voters thereof one County Commissioner, who shall hold his office for four years and until his successor shall be elected and qualified. The County Commissioners so chosen, with the County Judge as presiding officer, shall compose the County Commissioners Court, which shall exercise such powers and jurisdiction over all county business, as is conferred by this Constitution and the laws of the State, or as may be hereafter prescribed.
 
 ## Poll Tax
 
