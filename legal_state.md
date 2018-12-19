@@ -65,6 +65,12 @@ Texas's poll tax was unconstitutional in 1964 with the passage of the 24th Amend
 
 ## State-City Fights
 
+Texas goes by [Dillon's Rule](https://www.nlc.org/resource/cities-101-delegation-of-power) - cities only have powers delegated to them by the state government and inherently cannot overrules the state's laws. 
+
+[Article on Abbott's fights with local government](http://www.governing.com/topics/politics/gov-texas-abbott-preemption.html)
+
 [House Bill 40 overruling Denton's ban on fracking](https://capitol.texas.gov/tlodocs/84R/billtext/pdf/HB00040F.pdf#navpanes=0)
 
 [Supreme Court of Texas overrules Laredo's plastic bag ban](http://www.txcourts.gov/media/1441865/160748.pdf)
+
+[House Bill 7](https://capitol.texas.gov/tlodocs/851/billtext/pdf/HB00007F.pdf#navpanes=0)  This may have been the end of Abbott's goal overriding local tree ordinances.
