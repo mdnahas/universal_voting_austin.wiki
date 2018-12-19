@@ -2,7 +2,10 @@
 
 [Austin's City Charter](https://library.municode.com/tx/austin/codes/code_of_ordinances?nodeId=CH)
 
-! We need to look into "home rule" charters.  The idea was that the city might only have to obey the state constitution and could overrule state laws.  It might not exist any more.  There's a note in the state constitution in Article IX Section 3 saying it was repealed.  
+Charter, Article IV, Section 1: The people of the city reserve the power of direct legislation by initiative, and in the exercise of such power may propose any ordinance, not in conflict with this Charter, the state constitution, or the state laws except an ordinance appropriating money or authorizing the levy of taxes. Any initiated ordinance may be submitted to the council by a petition signed by qualified voters of the city equal in number to the number of signatures required by state law to initiate an amendment to this Charter.
+
+_There is a question of ordinance vs. amendment to the city's charter.  Are these the same thing?  Does the city's initiatives have similar requirements, but legal differences?_
+
 
 # State Laws
 
