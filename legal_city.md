@@ -10,6 +10,9 @@
 
 [State laws on initiatives](https://statutes.capitol.texas.gov/Docs/EL/htm/EL.277.htm#277.002)
 
+[House Bill 40, overruling Denton's ban on fracking](https://capitol.texas.gov/tlodocs/84R/billtext/pdf/HB00040F.pdf#navpanes=0)
+
+
 # Ballot Measures ("Inititative Petititions")
 [Austin's rules for citizen-initiated ballot propositions](http://austintexas.gov/page/initiative-petitions)
 
