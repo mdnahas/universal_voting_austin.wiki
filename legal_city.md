@@ -4,6 +4,11 @@
 
 ! We need to look into "home rule" charters.  The idea was that the city might only have to obey the state constitution and could overrule state laws.  It might not exist any more.  There's a note in the state constitution in Article IX Section 3 saying it was repealed.  
 
+# State Laws
+
+[State laws on City Charters and Amendments](https://statutes.capitol.texas.gov/Docs/LG/htm/LG.9.htm)
+
+[State laws on initiatives](https://statutes.capitol.texas.gov/Docs/EL/htm/EL.277.htm#277.002)
 
 # Ballot Measures ("Inititative Petititions")
 [Austin's rules for citizen-initiated ballot propositions](http://austintexas.gov/page/initiative-petitions)
