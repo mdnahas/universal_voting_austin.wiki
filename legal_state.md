@@ -63,6 +63,8 @@ A city is a corporation.  It can create its own charter ("Home Rule"?) or fall u
 
 Texas's poll tax was unconstitutional in 1964 with the passage of the 24th Amendment to the US Constitution.  [The Texas constitution was amended in 1966 to remove it.](https://lrl.texas.gov/legis/billsearch/amendmentDetails.cfm?amendmentID=258&legSession=59-0&billTypedetail=HJR&billNumberDetail=13)  (Texas did not ratify the US Amendment until 2009.  Sigh.)
 
-## Plastic Bag Ban
+## State-City Fights
+
+[House Bill 40 overruling Denton's ban on fracking](https://capitol.texas.gov/tlodocs/84R/billtext/pdf/HB00040F.pdf#navpanes=0)
 
 [Supreme Court of Texas overrules Laredo's plastic bag ban](http://www.txcourts.gov/media/1441865/160748.pdf)
