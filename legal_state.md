@@ -77,4 +77,4 @@ Texas goes by [Dillon's Rule](https://www.nlc.org/resource/cities-101-delegation
 
 ## Timing
 
-[Election Code, Chapter 3](https://statutes.capitol.texas.gov/Docs/EL/pdf/EL.3.pdf), Section 005:  TIME FOR ORDERING ELECTION. (a) Except as provided by Subsections (c) and (d), an election ordered by an authority of a political subdivision shall be ordered not later than the 62nd day before election day.
+[Election Code, Title 1, Chapter 3](https://statutes.capitol.texas.gov/Docs/EL/pdf/EL.3.pdf), Section 3.005:  TIME FOR ORDERING ELECTION. (a) Except as provided by Subsections (c) and (d), an election ordered by an authority of a political subdivision shall be ordered not later than the 62nd day before election day.
