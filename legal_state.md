@@ -74,3 +74,7 @@ Texas goes by [Dillon's Rule](https://www.nlc.org/resource/cities-101-delegation
 [Supreme Court of Texas overrules Laredo's plastic bag ban](http://www.txcourts.gov/media/1441865/160748.pdf)
 
 [House Bill 7](https://capitol.texas.gov/tlodocs/851/billtext/pdf/HB00007F.pdf#navpanes=0)  This may have been the end of Abbott's goal overriding local tree ordinances.
+
+## Timing
+
+[Election Code, Chapter 3](https://statutes.capitol.texas.gov/Docs/EL/pdf/EL.3.pdf), Section 005:  TIME FOR ORDERING ELECTION. (a) Except as provided by Subsections (c) and (d), an election ordered by an authority of a political subdivision shall be ordered not later than the 62nd day before election day.
